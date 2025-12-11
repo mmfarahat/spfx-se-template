@@ -1,0 +1,40 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.2.0.schema.json",
+    "solution": {
+        "name": "spfx-se-template-client-side-solution",
+        "id": "e44df44c-1122-4333-8444-555566667777",
+        "version": "1.0.0.0",
+        "includeClientSideAssets": true,
+        "skipFeatureDeployment": true,
+        "isDomainIsolated": false,
+        "developer": {
+            "name": "",
+            "websiteUrl": "",
+            "privacyUrl": "",
+            "termsOfUseUrl": "",
+            "mpnId": "Undefined-1.15.2"
+        },
+        "metadata": {
+            "shortDescription": {
+                "default": "spfx-se-template description"
+            },
+            "longDescription": {
+                "default": "spfx-se-template description"
+            },
+            "screenshotPaths": [],
+            "videoUrl": "",
+            "categories": []
+        },
+        "features": [
+            {
+                "title": "spfx-se-template Feature",
+                "description": "The feature that activates the extensions",
+                "id": "f55ef55d-2233-4444-9555-666677778888",
+                "version": "1.0.0.0"
+            }
+        ]
+    },
+    "paths": {
+        "zippedPackage": "solution/spfx-se-template.sppkg"
+    }
+}

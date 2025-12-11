@@ -1,0 +1,27 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/serve.2.0.schema.json",
+    "port": 4321,
+    "https": true,
+    "serveConfigurations": {
+        "default": {
+            "pageUrl": "https://entersharepointurl",
+            "customActions": {
+                "e44df44c-1122-4333-8444-555566667777": {
+                    "location": "ClientSideExtension.ApplicationCustomizer",
+                    "properties": {
+                        "testMessage": "Test message"
+                    }
+                }
+            }
+        },
+        "statusRenderer": {
+            "pageUrl": "https://entersharepointurl/Lists/MyList/AllItems.aspx",
+            "customActions": {
+                "d66ef66d-3344-5555-0666-777788889999": {
+                    "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+                    "properties": {}
+                }
+            }
+        }
+    }
+}

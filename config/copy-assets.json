@@ -1,0 +1,4 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/copy-assets.1.2.schema.json",
+    "deployCdnPath": "temp/deploy"
+}

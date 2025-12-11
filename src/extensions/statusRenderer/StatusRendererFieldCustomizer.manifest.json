@@ -1,0 +1,10 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-extension-manifest.json",
+    "id": "d66ef66d-3344-5555-0666-777788889999",
+    "alias": "StatusRendererFieldCustomizer",
+    "componentType": "Extension",
+    "extensionType": "FieldCustomizer",
+    "version": "*",
+    "manifestVersion": 2,
+    "requiresCustomScript": false
+}

@@ -1,0 +1,7 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/deploy-azure-storage.1.2.schema.json",
+    "workingDir": "./temp/deploy",
+    "account": "<!-- ENTER YOUR ACCOUNT NAME HERE -->",
+    "container": "<!-- ENTER YOUR CONTAINER NAME HERE -->",
+    "accessKey": "<!-- ENTER YOUR ACCESS KEY HERE -->"
+}
